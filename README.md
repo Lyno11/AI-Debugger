@@ -195,6 +195,7 @@ Once both are running, open your browser to `http://localhost:5173`. Your React 
 
 ## Author
 **Lyno Takudzwa Chihwehwete**
+Made For GDG Pace University
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
